@@ -1,7 +1,7 @@
 ---
 title: "Firing the Babysitter: Why Daemonless Moved On From s6"
 date: 2026-11-06T15:00:00-05:00
-draft: true
+draft: false
 tags: ["freebsd", "daemonless", "containers", "s6", "rcd", "podman", "kubernetes"]
 categories: ["Daemonless"]
 ---
