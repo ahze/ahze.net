@@ -16,6 +16,15 @@ Bringing the "Docker experience" to FreeBSD Jails using Podman, ocijail, and s6-
 - **Role:** Creator & Maintainer
 - **Stack:** FreeBSD, Shell, Python, Podman
 
+### [fjord](https://fjord.daemonless.io)
+
+<img src="https://fjord.daemonless.io/img/fjord-logo.svg" width="120" alt="fjord Logo">
+
+**Compose Stack Manager & App Store for FreeBSD (and Linux).**
+A lightweight web UI and single static Go daemon (`fjordd`) for deploying, updating, and managing OCI container stacks across Podman and AppJail.
+- **Role:** Creator & Maintainer
+- **Stack:** Go, Svelte, FreeBSD, Linux, Podman, AppJail
+
 ---
 
 ## Past Projects
