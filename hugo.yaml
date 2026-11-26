@@ -32,6 +32,7 @@ params:
   title: Michael Johnson
   description: "Technical Program Manager, FreeBSD Enthusiast, Creator of Daemonless."
   author: Michael Johnson
+  DateFormat: "2006-01-02"
   
   # PaperMod specific
   defaultTheme: auto
