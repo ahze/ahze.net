@@ -149,7 +149,7 @@ The images did shrink, but not by anything you'd brag about: `base` is 231 MB, `
 
 `base` keeps building with s6, so anything built on it keeps working. App images moved one repo at a time, and their existing tags picked up the change on the next build. If you were reading those log files, that is when they stopped.
 
-The Kubernetes side is what I wanted to know about. On November 1 I ran the fleet through dbuild's tests on a single-node FreeBSD 15.1 cluster using Doug's stack: 134 images, 130 passed. One of the two failures is a test fixture the registry refused to serve, the other is a screenshot check that came in a hair under its threshold on a page that matches its baseline, and two images have no test configured. Those runs were as root with `PUID`/`PGID`, today's default contract, so they don't say anything about the non-root gap above.
+The Kubernetes side is what I wanted to know about. On 2026-11-01 I ran the fleet through dbuild's tests on a single-node FreeBSD 15.1 cluster using Doug's stack: 134 images, 130 passed. One of the two failures is a test fixture the registry refused to serve, the other is a screenshot check that came in a hair under its threshold on a page that matches its baseline, and two images have no test configured. Those runs were as root with `PUID`/`PGID`, today's default contract, so they don't say anything about the non-root gap above.
 
 ## The Verdict
 
