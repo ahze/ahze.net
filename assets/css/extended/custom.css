@@ -41,3 +41,296 @@ pre.mermaid svg {
         grid-template-columns: 1fr;
     }
 }
+
+/* Date Standards Explorer shortcode */
+.ds-explorer {
+    margin: 2rem 0;
+    width: min(calc(100vw - 2rem), 1040px);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.92rem;
+}
+
+.ds-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.ds-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.ds-pill {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--entry);
+    color: var(--primary);
+    border-radius: 999px;
+    padding: 0.35rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ds-pill:hover {
+    border-color: var(--secondary);
+}
+
+.ds-pill .ds-count {
+    font-size: 0.75rem;
+    opacity: 0.75;
+}
+
+.ds-pill.is-active {
+    background: var(--primary);
+    color: var(--theme);
+    border-color: var(--primary);
+}
+
+.ds-pill-approved.is-active {
+    background: #15803d;
+    border-color: #15803d;
+    color: #fff;
+}
+
+.ds-pill-tolerated.is-active {
+    background: #b45309;
+    border-color: #b45309;
+    color: #fff;
+}
+
+.ds-pill-crime.is-active {
+    background: #b91c1c;
+    border-color: #b91c1c;
+    color: #fff;
+}
+
+.ds-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    flex: 1 1 280px;
+    justify-content: flex-end;
+}
+
+.ds-select,
+.ds-search {
+    background: var(--entry);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.4rem 0.65rem;
+    font-size: 0.85rem;
+}
+
+.ds-search {
+    min-width: 220px;
+    flex: 1 1 200px;
+    max-width: 320px;
+}
+
+.ds-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.82rem;
+    color: var(--secondary);
+    margin-bottom: 0.6rem;
+}
+
+.ds-reset {
+    background: none;
+    border: none;
+    color: var(--primary);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.82rem;
+    padding: 0;
+}
+
+.ds-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+    background: var(--entry);
+}
+
+.post-content .ds-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    display: table;
+}
+
+.post-content .ds-table th,
+.post-content .ds-table td {
+    padding: 0.65rem 0.75rem;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    text-align: left;
+}
+
+.post-content .ds-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.post-content .ds-table thead th {
+    background: var(--code-bg);
+    color: var(--primary);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+.ds-sortable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.ds-sortable::after {
+    content: " ↕";
+    opacity: 0.35;
+    font-size: 0.75em;
+}
+
+.ds-sortable[data-dir="asc"]::after {
+    content: " ↑";
+    opacity: 0.9;
+}
+
+.ds-sortable[data-dir="desc"]::after {
+    content: " ↓";
+    opacity: 0.9;
+}
+
+.ds-std-name {
+    font-weight: 600;
+    color: var(--primary);
+    line-height: 1.3;
+}
+
+.ds-std-desc {
+    font-size: 0.84rem;
+    color: var(--secondary);
+    margin-top: 0.2rem;
+    line-height: 1.4;
+}
+
+.ds-cat-tag {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-size: 0.72rem;
+    color: var(--secondary);
+    background: var(--code-bg);
+    padding: 0.1rem 0.45rem;
+    border-radius: 4px;
+}
+
+.ds-cell-format {
+    white-space: nowrap;
+}
+
+.post-content .ds-code {
+    font-size: 0.82rem;
+    padding: 0.15rem 0.4rem;
+    background: var(--code-bg);
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.ds-example {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    margin-top: 0.25rem;
+}
+
+.ds-col-iso,
+.ds-col-verdict {
+    white-space: nowrap;
+}
+
+.ds-col-ref {
+    white-space: nowrap;
+    font-size: 0.84rem;
+}
+
+.ds-iso,
+.ds-verdict {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.ds-iso-yes,
+.ds-verdict-approved {
+    background: rgba(21, 128, 61, 0.14);
+    color: #166534;
+}
+
+.ds-verdict-tolerated {
+    background: rgba(180, 83, 9, 0.15);
+    color: #92400e;
+}
+
+.ds-iso-no,
+.ds-verdict-crime {
+    background: rgba(185, 28, 28, 0.14);
+    color: #991b1b;
+}
+
+[data-theme="dark"] .ds-iso-yes,
+[data-theme="dark"] .ds-verdict-approved {
+    background: rgba(34, 197, 94, 0.18);
+    color: #86efac;
+}
+
+[data-theme="dark"] .ds-verdict-tolerated {
+    background: rgba(245, 158, 11, 0.2);
+    color: #fcd34d;
+}
+
+[data-theme="dark"] .ds-iso-no,
+[data-theme="dark"] .ds-verdict-crime {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+}
+
+.ds-empty {
+    text-align: center !important;
+    color: var(--secondary);
+    padding: 2rem 1rem !important;
+}
+
+@media (max-width: 720px) {
+    .ds-explorer {
+        width: 100%;
+        left: 0;
+        transform: none;
+    }
+
+    .ds-inputs {
+        justify-content: stretch;
+    }
+
+    .ds-select,
+    .ds-search {
+        width: 100%;
+        max-width: none;
+    }
+}

@@ -1,0 +1,2198 @@
+{
+  "schemaVersion": "3.0.0",
+  "generatedDate": "2026-11-26",
+  "referenceDate": "2026-11-26",
+  "totalEntryCount": 156,
+  "iso8601CompliantCount": 124,
+  "verdictCounts": {
+    "Approved": 124,
+    "Tolerated": 11,
+    "Crime": 21
+  },
+  "formats": [
+    {
+      "id": "iso-8601-extended-calendar",
+      "standard": "ISO 8601 (Extended Calendar)",
+      "description": "International standard extended calendar date (§5.2.2.1; Default)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-basic-calendar",
+      "standard": "ISO 8601 (Basic Calendar)",
+      "description": "International standard basic calendar date (§5.2.2.1; no separators)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-extended-ordinal",
+      "standard": "ISO 8601 (Extended Ordinal)",
+      "description": "International standard day-of-year ordinal date (001–366; §5.2.3)",
+      "format": "YYYY-DDD",
+      "example": "2026-330",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-basic-ordinal",
+      "standard": "ISO 8601 (Basic Ordinal)",
+      "description": "International standard unhyphenated ordinal date (§5.2.3)",
+      "format": "YYYYDDD",
+      "example": "2026330",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-extended-week",
+      "standard": "ISO 8601 (Extended Week Date)",
+      "description": "International standard ISO week-numbering date (W01–W53, day 1–7; §5.2.4)",
+      "format": "YYYY-Www-D",
+      "example": "2026-W48-4",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-basic-week",
+      "standard": "ISO 8601 (Basic Week Date)",
+      "description": "International standard unhyphenated ISO week-numbering date (§5.2.4)",
+      "format": "YYYYWwwD",
+      "example": "2026W484",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-1-2019-amd1-2022",
+      "standard": "ISO 8601-1:2019/Amd 1:2022",
+      "description": "Part 1 + Amendment 1 (Extended calendar date)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO Amd 1:2022",
+        "url": "https://www.iso.org/standard/81801.html"
+      }
+    },
+    {
+      "id": "iso-8601-1-2019-extended",
+      "standard": "ISO 8601-1:2019 (Part 1 — Extended)",
+      "description": "Current edition basic rules, complete calendar date extended representation",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-1-2019-basic",
+      "standard": "ISO 8601-1:2019 (Part 1 — Basic)",
+      "description": "Current edition basic rules, complete calendar date basic representation",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "iso-8601-2-2019-edtf",
+      "standard": "ISO 8601-2:2019 (Part 2 — EDTF)",
+      "description": "Extended date representations (EDTF Level 0 inherits Part 1 extended date)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-2:2019",
+        "url": "https://www.iso.org/standard/70908.html"
+      }
+    },
+    {
+      "id": "iso-8601-2-2019-amd1-2025",
+      "standard": "ISO 8601-2:2019/Amd 1:2025",
+      "description": "Part 2 Extensions Amendment 1 (canonical expressions & arithmetic)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601-2 Amd 1",
+        "url": "https://www.iso.org/standard/87542.html"
+      }
+    },
+    {
+      "id": "iso-8601-2004",
+      "standard": "ISO 8601:2004",
+      "description": "Third edition extended calendar date (removed two-digit truncated years)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601:2004",
+        "url": "https://www.iso.org/standard/40874.html"
+      }
+    },
+    {
+      "id": "iso-8601-2000",
+      "standard": "ISO 8601:2000",
+      "description": "Second edition extended calendar date",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601:2000",
+        "url": "https://www.iso.org/standard/26780.html"
+      }
+    },
+    {
+      "id": "iso-8601-2000-2digit",
+      "standard": "ISO 8601:2000 (Truncated 2-Digit Year)",
+      "description": "Deprecated truncated year form permitted by agreement until 2004",
+      "format": "YY-MM-DD",
+      "example": "26-11-26",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601:2000",
+        "url": "https://www.iso.org/standard/26780.html"
+      }
+    },
+    {
+      "id": "iso-8601-1988",
+      "standard": "ISO 8601:1988",
+      "description": "First edition extended calendar date (consolidated ISO 2014, 2015, 2711, 3307, 4031)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 8601:1988",
+        "url": "https://www.iso.org/standard/15903.html"
+      }
+    },
+    {
+      "id": "iso-2014-1976-hyphen",
+      "standard": "ISO 2014:1976 (Hyphenated)",
+      "description": "Pre-8601 standard (succeeded ISO/R 2014:1971) for all-numeric calendar dates",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 2014:1976",
+        "url": "https://www.iso.org/standard/6775.html"
+      }
+    },
+    {
+      "id": "iso-2014-1976-space",
+      "standard": "ISO 2014:1976 (Space-Delimited)",
+      "description": "1976 spec permitted space separators (§3.4; later dropped by ISO 8601)",
+      "format": "YYYY MM DD",
+      "example": "2026 11 26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 2014:1976",
+        "url": "https://www.iso.org/standard/6775.html"
+      }
+    },
+    {
+      "id": "iso-2014-1976-basic",
+      "standard": "ISO 2014:1976 (Basic)",
+      "description": "1976 spec unhyphenated all-numeric form",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 2014:1976",
+        "url": "https://www.iso.org/standard/6775.html"
+      }
+    },
+    {
+      "id": "iso-2711-1973",
+      "standard": "ISO 2711:1973 (Ordinal Date)",
+      "description": "Pre-8601 international standard for ordinal day-of-year representation",
+      "format": "YYYY-DDD",
+      "example": "2026-330",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 2711:1973",
+        "url": "https://www.iso.org/standard/7734.html"
+      }
+    },
+    {
+      "id": "iso-2015-1976",
+      "standard": "ISO 2015:1976 (Week Numbering)",
+      "description": "Pre-8601 standard defining Monday-start ISO week numbering",
+      "format": "YYYY-Www-D",
+      "example": "2026-W48-4",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 2015:1976",
+        "url": "https://www.iso.org/standard/6776.html"
+      }
+    },
+    {
+      "id": "iso-iec-9075-sql-date",
+      "standard": "ISO/IEC 9075 (SQL DATE Literal)",
+      "description": "International SQL standard DATE 'YYYY-MM-DD' literal syntax",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO/IEC 9075-2",
+        "url": "https://www.iso.org/standard/76583.html"
+      }
+    },
+    {
+      "id": "iso-20022-isodate",
+      "standard": "ISO 20022 (ISODate)",
+      "description": "Financial services messaging standard ISODate datatype",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ISO 20022",
+        "url": "https://www.iso20022.org/"
+      }
+    },
+    {
+      "id": "itu-t-x680-asn1-date",
+      "standard": "ITU-T X.680 (ASN.1 DATE)",
+      "description": "Abstract Syntax Notation One built-in DATE type",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "international-standard",
+      "reference": {
+        "label": "ITU-T X.680",
+        "url": "https://www.itu.int/rec/T-REC-X.680"
+      }
+    },
+    {
+      "id": "rfc-3339-full-date",
+      "standard": "RFC 3339 (full-date)",
+      "description": "Date and Time on the Internet (Section 5.6 full-date ABNF production)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 3339 §5.6",
+        "url": "https://www.rfc-editor.org/rfc/rfc3339#section-5.6"
+      }
+    },
+    {
+      "id": "rfc-9557-ixdtf",
+      "standard": "RFC 9557 (IXDTF)",
+      "description": "Timestamps with Additional Information (extends RFC 3339; date inherits full-date)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 9557",
+        "url": "https://www.rfc-editor.org/rfc/rfc9557"
+      }
+    },
+    {
+      "id": "rfc-8943-cbor-1004",
+      "standard": "RFC 8943 (CBOR Tag 1004)",
+      "description": "CBOR full-date string tag referencing RFC 3339 full-date",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 8943",
+        "url": "https://www.rfc-editor.org/rfc/rfc8943"
+      }
+    },
+    {
+      "id": "rfc-5545-icalendar",
+      "standard": "RFC 5545 (iCalendar DATE)",
+      "description": "Internet Calendaring and Scheduling DATE value type (§3.3.4)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 5545 §3.3.4",
+        "url": "https://www.rfc-editor.org/rfc/rfc5545#section-3.3.4"
+      }
+    },
+    {
+      "id": "rfc-6350-vcard",
+      "standard": "RFC 6350 (vCard DATE)",
+      "description": "vCard 4.0 complete calendar date representation",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 6350 §4.3.1",
+        "url": "https://www.rfc-editor.org/rfc/rfc6350#section-4.3.1"
+      }
+    },
+    {
+      "id": "rfc-5322-email",
+      "standard": "RFC 5322 (Internet Message Date)",
+      "description": "Email header alphanumeric date format",
+      "format": "ddd, DD MMM YYYY",
+      "example": "Thu, 26 Nov 2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 5322 §3.3",
+        "url": "https://www.rfc-editor.org/rfc/rfc5322#section-3.3"
+      }
+    },
+    {
+      "id": "rfc-9110-http-date",
+      "standard": "RFC 9110 / RFC 1123 (HTTP-date)",
+      "description": "IMF-fixdate HTTP header date representation",
+      "format": "ddd, DD MMM YYYY",
+      "example": "Thu, 26 Nov 2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 9110 §5.6.7",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110#section-5.6.7"
+      }
+    },
+    {
+      "id": "rfc-850-obsolete-http",
+      "standard": "RFC 850 (Obsolete HTTP/Usenet)",
+      "description": "Legacy Usenet/HTTP date format with 2-digit year",
+      "format": "dddd, DD-MMM-YY",
+      "example": "Thursday, 26-Nov-26",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "RFC 9110 §5.6.7",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110#section-5.6.7"
+      }
+    },
+    {
+      "id": "ansi-c-asctime",
+      "standard": "ANSI C asctime() / ctime()",
+      "description": "Traditional C library fixed-width timestamp date",
+      "format": "ddd MMM DD YYYY",
+      "example": "Thu Nov 26 2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "internet-rfc",
+      "reference": {
+        "label": "POSIX asctime",
+        "url": "https://pubs.opengroup.org/onlinepubs/9699919799/functions/asctime.html"
+      }
+    },
+    {
+      "id": "en-28601-1992",
+      "standard": "EN 28601:1992",
+      "description": "Historical European CEN adoption of ISO 8601:1988",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "CEN / EN 28601",
+        "url": "https://standards.cencenelec.eu/"
+      }
+    },
+    {
+      "id": "bs-iso-8601-1-2019",
+      "standard": "BS ISO 8601-1:2019",
+      "description": "British Standards Institution adoption of ISO 8601-1:2019",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "BSI Shop",
+        "url": "https://knowledge.bsigroup.com/products/date-and-time-representations-for-information-interchange-basic-rules"
+      }
+    },
+    {
+      "id": "uk-commonwealth-slash",
+      "standard": "UK / Commonwealth Customary",
+      "description": "Traditional British/Commonwealth little-endian slash format",
+      "format": "DD/MM/YYYY",
+      "example": "26/11/2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "CLDR en-GB",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "din-iso-8601-1",
+      "standard": "DIN ISO 8601-1",
+      "description": "German national adoption of ISO 8601-1",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "DIN Media",
+        "url": "https://www.dinmedia.de/en/standard/din-iso-8601-1/357142297"
+      }
+    },
+    {
+      "id": "din-5008-iso",
+      "standard": "DIN 5008 (International)",
+      "description": "German text/document layout standard prescribing YYYY-MM-DD",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "DIN 5008",
+        "url": "https://www.dinmedia.de/en/standard/din-5008/316679695"
+      }
+    },
+    {
+      "id": "din-5008-domestic",
+      "standard": "DIN 5008 (Domestic Dot)",
+      "description": "German domestic little-endian dot notation",
+      "format": "DD.MM.YYYY",
+      "example": "26.11.2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "DIN 5008",
+        "url": "https://www.dinmedia.de/en/standard/din-5008/316679695"
+      }
+    },
+    {
+      "id": "ansi-x3-30-1985",
+      "standard": "ANSI X3.30-1985",
+      "description": "US national standard (lineage from X3.30-1971) for calendar date interchange",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "ANSI Webstore",
+        "url": "https://webstore.ansi.org/"
+      }
+    },
+    {
+      "id": "ansi-x3-30-ordinal",
+      "standard": "ANSI X3.30-1985 (Ordinal)",
+      "description": "US national standard 4-digit year + 3-digit ordinal day",
+      "format": "YYYYDDD",
+      "example": "2026330",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "ANSI Webstore",
+        "url": "https://webstore.ansi.org/"
+      }
+    },
+    {
+      "id": "ansi-incits-30-1997",
+      "standard": "ANSI INCITS 30-1997",
+      "description": "Updated US national standard mapping to ISO 8601 complete basic calendar date",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "INCITS 30-1997",
+        "url": "https://webstore.ansi.org/standards/incits/incits301997r2008"
+      }
+    },
+    {
+      "id": "fips-pub-4-1",
+      "standard": "FIPS PUB 4-1 (Withdrawn)",
+      "description": "US Federal adoption of ANSI X3.30-1985 (withdrawn 2008-09-02)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "NIST CSRC",
+        "url": "https://csrc.nist.gov/pubs/fips/4-1/final"
+      }
+    },
+    {
+      "id": "fips-pub-4-2",
+      "standard": "FIPS PUB 4-2 (Withdrawn)",
+      "description": "US Federal adoption of ANSI INCITS 30-1997 (withdrawn 2008-09-02)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "NIST CSRC",
+        "url": "https://csrc.nist.gov/pubs/fips/4-2/final"
+      }
+    },
+    {
+      "id": "us-customary-slash",
+      "standard": "US Customary Middle-Endian",
+      "description": "Standard American civilian/commercial slash format",
+      "format": "MM/DD/YYYY",
+      "example": "11/26/2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "CLDR en-US",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "us-customary-short",
+      "standard": "US Customary Short (2-Digit Year)",
+      "description": "Legacy American 2-digit year slash format",
+      "format": "MM/DD/YY",
+      "example": "11/26/26",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "CLDR en-US",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "us-military-dtg",
+      "standard": "US Military / DoD Alphanumeric",
+      "description": "Department of Defense day-month-year format",
+      "format": "DD MMM YYYY",
+      "example": "26 NOV 2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "DoD Style Guide",
+        "url": "https://www.defense.gov/Resources/Military-Departments/DOD-Websites/"
+      }
+    },
+    {
+      "id": "can-csa-z234-5",
+      "standard": "CAN/CSA-Z234.5:1989 (Withdrawn)",
+      "description": "Canadian national adoption of ISO 8601:1988 (withdrawn 2012-10-31)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "CSA Group",
+        "url": "https://www.csagroup.org/store/product/CAN-CSA-Z234.5-89/"
+      }
+    },
+    {
+      "id": "ss-iso-8601",
+      "standard": "SS-ISO 8601",
+      "description": "Swedish Standards Institute adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "SIS Sweden",
+        "url": "https://www.sis.se/produkter/terminologi-och-dokumentation/informationsvetenskap-publicering/ssiso860112019/"
+      }
+    },
+    {
+      "id": "lst-iso-8601",
+      "standard": "LST ISO 8601",
+      "description": "Lithuanian Standards Board adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "LST Lithuania",
+        "url": "https://eshop.lsd.lt/"
+      }
+    },
+    {
+      "id": "gost-r-7-0-64",
+      "standard": "GOST R 7.0.64-2018",
+      "description": "Russian national standard based on ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "Rosstandart",
+        "url": "https://www.rst.gov.ru/"
+      }
+    },
+    {
+      "id": "gost-r-7-0-97",
+      "standard": "GOST R 7.0.97-2016 (Domestic)",
+      "description": "Russian organizational documentation little-endian dot format",
+      "format": "DD.MM.YYYY",
+      "example": "26.11.2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "Rosstandart",
+        "url": "https://www.rst.gov.ru/"
+      }
+    },
+    {
+      "id": "jis-x-0301-extended",
+      "standard": "JIS X 0301 (Extended)",
+      "description": "Japanese Industrial Standard Gregorian calendar date (hyphenated form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "JISC JIS X 0301",
+        "url": "https://www.jisc.go.jp/"
+      }
+    },
+    {
+      "id": "jis-x-0301-basic",
+      "standard": "JIS X 0301 (Basic)",
+      "description": "Japanese Industrial Standard Gregorian calendar date (unhyphenated form)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "JISC JIS X 0301",
+        "url": "https://www.jisc.go.jp/"
+      }
+    },
+    {
+      "id": "jis-x-0301-era",
+      "standard": "JIS X 0301 (Imperial Era)",
+      "description": "Japanese Imperial Era notation (Reiwa 8)",
+      "format": "gyy.MM.dd",
+      "example": "R08.11.26",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "national-standard",
+      "reference": {
+        "label": "JISC JIS X 0301",
+        "url": "https://www.jisc.go.jp/"
+      }
+    },
+    {
+      "id": "japan-customary-slash",
+      "standard": "Japan (Customary Slash)",
+      "description": "Everyday Japanese business/computing big-endian slash convention",
+      "format": "YYYY/MM/DD",
+      "example": "2026/11/26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "CLDR ja-JP",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "ks-x-iso-8601",
+      "standard": "KS X ISO 8601",
+      "description": "South Korean national standard adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "KATS e-Standard",
+        "url": "https://standard.go.kr/"
+      }
+    },
+    {
+      "id": "korea-customary-dot",
+      "standard": "Korea (Customary Spaced Dot)",
+      "description": "Everyday South Korean dot-and-space big-endian convention",
+      "format": "YYYY. MM. DD.",
+      "example": "2026. 11. 26.",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "CLDR ko-KR",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "gb-t-7408-extended",
+      "standard": "GB/T 7408 (Extended)",
+      "description": "Chinese national standard (hyphenated form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "SAC GB/T 7408",
+        "url": "https://openstd.samr.gov.cn/"
+      }
+    },
+    {
+      "id": "gb-t-7408-basic",
+      "standard": "GB/T 7408 (Basic)",
+      "description": "Chinese national standard (basic unhyphenated form)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "SAC GB/T 7408",
+        "url": "https://openstd.samr.gov.cn/"
+      }
+    },
+    {
+      "id": "cns-7648-extended",
+      "standard": "CNS 7648",
+      "description": "Taiwanese national standard adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "BSMI CNS",
+        "url": "https://www.cnsonline.com.tw/"
+      }
+    },
+    {
+      "id": "taiwan-customary-slash",
+      "standard": "Taiwan (Customary Slash)",
+      "description": "Everyday Taiwanese big-endian slash convention",
+      "format": "YYYY/MM/DD",
+      "example": "2026/11/26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "CLDR zh-Hant-TW",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "is-7900",
+      "standard": "IS 7900:2001",
+      "description": "Bureau of Indian Standards adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "BIS Standards",
+        "url": "https://www.services.bis.gov.in/"
+      }
+    },
+    {
+      "id": "as-iso-8601",
+      "standard": "AS ISO 8601-2007",
+      "description": "Standards Australia adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "Standards Australia",
+        "url": "https://www.standards.org.au/"
+      }
+    },
+    {
+      "id": "sans-8601",
+      "standard": "SANS 8601",
+      "description": "South African National Standard adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "SABS Webstore",
+        "url": "https://store.sabs.co.za/"
+      }
+    },
+    {
+      "id": "msz-iso-8601",
+      "standard": "MSZ ISO 8601",
+      "description": "Hungarian national standard adoption of ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "national-standard",
+      "reference": {
+        "label": "MSZT Hungary",
+        "url": "https://www.mszt.hu/"
+      }
+    },
+    {
+      "id": "hungary-customary-dot",
+      "standard": "Hungary (Customary Spaced Dot)",
+      "description": "Everyday Hungarian dot-and-space big-endian convention",
+      "format": "YYYY. MM. DD.",
+      "example": "2026. 11. 26.",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "CLDR hu-HU",
+        "url": "https://cldr.unicode.org/"
+      }
+    },
+    {
+      "id": "w3c-datetime",
+      "standard": "W3C Date and Time Formats",
+      "description": "W3C Note Complete date profile (YYYY-MM-DD)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "W3C Note",
+        "url": "https://www.w3.org/TR/NOTE-datetime"
+      }
+    },
+    {
+      "id": "xsd-date",
+      "standard": "XML Schema (xs:date)",
+      "description": "W3C XSD primitive date datatype (canonical 4-digit no-offset subset)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "W3C XSD 1.1",
+        "url": "https://www.w3.org/TR/xmlschema11-2/#date"
+      }
+    },
+    {
+      "id": "html-valid-date",
+      "standard": "HTML Living Standard",
+      "description": "WHATWG valid date string (<input type=\"date\">, <time datetime>)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "WHATWG HTML",
+        "url": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#valid-date-string"
+      }
+    },
+    {
+      "id": "ecma-262",
+      "standard": "ECMA-262",
+      "description": "JavaScript Date Time String Format (date-only form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "ECMA-262 §21.4.1.32",
+        "url": "https://tc39.es/ecma262/#sec-date-time-string-format"
+      }
+    },
+    {
+      "id": "openapi-date",
+      "standard": "OpenAPI Specification",
+      "description": "type: string, format: date (consumes RFC 3339 full-date)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "OpenAPI 3.1",
+        "url": "https://spec.openapis.org/oas/v3.1.0#data-types"
+      }
+    },
+    {
+      "id": "json-schema-date",
+      "standard": "JSON Schema",
+      "description": "format: \"date\" (consumes RFC 3339 full-date)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "JSON Schema",
+        "url": "https://json-schema.org/understanding-json-schema/reference/type#dates-and-times"
+      }
+    },
+    {
+      "id": "yaml-1-1-timestamp",
+      "standard": "YAML 1.1 (!!timestamp)",
+      "description": "YAML 1.1 language-independent timestamp tag (date-only form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "YAML 1.1 Timestamp",
+        "url": "https://yaml.org/type/timestamp.html"
+      }
+    },
+    {
+      "id": "toml-1-0-local-date",
+      "standard": "TOML v1.0.0",
+      "description": "Native Local Date literal",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "TOML v1.0.0",
+        "url": "https://toml.io/en/v1.0.0#local-date"
+      }
+    },
+    {
+      "id": "odata-v4-date",
+      "standard": "OData v4",
+      "description": "Edm.Date primitive type",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "OASIS OData v4",
+        "url": "https://docs.oasis-open.org/odata/odata-csdl-json/v4.01/odata-csdl-json-v4.01.html"
+      }
+    },
+    {
+      "id": "hl7-fhir-date",
+      "standard": "HL7 FHIR",
+      "description": "Healthcare interoperability date primitive (full-precision day form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "HL7 FHIR Datatypes",
+        "url": "https://hl7.org/fhir/datatypes.html#date"
+      }
+    },
+    {
+      "id": "sitemaps-lastmod",
+      "standard": "Sitemaps XML",
+      "description": "<lastmod> W3C date representation (complete date form)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "Sitemaps.org",
+        "url": "https://www.sitemaps.org/protocol.html#lastmoddef"
+      }
+    },
+    {
+      "id": "dublin-core-w3cdtf",
+      "standard": "Dublin Core (W3CDTF)",
+      "description": "DCMI encoding scheme for W3C Date and Time Formats",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "DCMI Terms",
+        "url": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/W3CDTF"
+      }
+    },
+    {
+      "id": "schema-org-date",
+      "standard": "Schema.org (Date)",
+      "description": "Structured data Date type referencing ISO 8601",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "Schema.org/Date",
+        "url": "https://schema.org/Date"
+      }
+    },
+    {
+      "id": "csvw-date",
+      "standard": "W3C CSV on the Web (CSVW)",
+      "description": "Default date datatype format (yyyy-MM-dd)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "W3C CSVW",
+        "url": "https://www.w3.org/TR/tabular-data-model/#formats-for-dates-and-times"
+      }
+    },
+    {
+      "id": "un-edifact-dtm-102",
+      "standard": "UN/EDIFACT (DTM 102)",
+      "description": "Electronic data interchange CCYYMMDD date format qualifier",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "UNECE EDIFACT",
+        "url": "https://unece.org/trade/uncefact/unedifact"
+      }
+    },
+    {
+      "id": "ansi-x12-d8",
+      "standard": "ANSI X12 (D8)",
+      "description": "EDI date format qualifier CCYYMMDD",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "X12 EDI",
+        "url": "https://x12.org/"
+      }
+    },
+    {
+      "id": "dicom-da",
+      "standard": "DICOM (DA)",
+      "description": "Medical imaging Date Value Representation (YYYYMMDD)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "DICOM PS3.5",
+        "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part05/sect_6.2.html"
+      }
+    },
+    {
+      "id": "fix-localmktdate",
+      "standard": "FIX Protocol (LocalMktDate)",
+      "description": "Financial Information eXchange date field (YYYYMMDD)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "data-serialization",
+      "reference": {
+        "label": "FIX Trading",
+        "url": "https://www.fixtrading.org/online-specification/"
+      }
+    },
+    {
+      "id": "dns-soa-serial",
+      "standard": "DNS SOA Serial (RFC 1912)",
+      "description": "Zone serial convention YYYYMMDDnn (date prefix)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "RFC 1912 §2.2",
+        "url": "https://www.rfc-editor.org/rfc/rfc1912#section-2.2"
+      }
+    },
+    {
+      "id": "keep-a-changelog",
+      "standard": "Keep a Changelog",
+      "description": "Project convention mandating ISO 8601 release headings",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "document-format",
+      "reference": {
+        "label": "Keep a Changelog",
+        "url": "https://keepachangelog.com/en/1.1.0/"
+      }
+    },
+    {
+      "id": "wikipedia-mos-date",
+      "standard": "Wikipedia MOS:DATE",
+      "description": "Wikipedia Manual of Style ISO 8601 format (tables/references)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "document-format",
+      "reference": {
+        "label": "Wikipedia MOS:DATE",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#ISO_8601"
+      }
+    },
+    {
+      "id": "jekyll-post-filename",
+      "standard": "Jekyll Post Filename",
+      "description": "Static site generator post prefix convention (YYYY-MM-DD-title.md)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "Jekyll Posts Docs",
+        "url": "https://jekyllrb.com/docs/posts/"
+      }
+    },
+    {
+      "id": "postgresql-iso",
+      "standard": "PostgreSQL (DateStyle = 'ISO')",
+      "description": "Default ISO date output for CE dates",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "PostgreSQL Docs",
+        "url": "https://www.postgresql.org/docs/current/datatype-datetime.html#DATATYPE-DATETIME-OUTPUT"
+      }
+    },
+    {
+      "id": "postgresql-to-char",
+      "standard": "PostgreSQL (to_char)",
+      "description": "to_char(d, 'YYYY-MM-DD')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "PostgreSQL Functions",
+        "url": "https://www.postgresql.org/docs/current/functions-formatting.html"
+      }
+    },
+    {
+      "id": "mysql-date",
+      "standard": "MySQL / MariaDB (DATE)",
+      "description": "Standard DATE column and DATE_FORMAT(d, '%Y-%m-%d') output",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "MySQL 8.4 Ref",
+        "url": "https://dev.mysql.com/doc/refman/8.4/en/datetime.html"
+      }
+    },
+    {
+      "id": "sqlite-date",
+      "standard": "SQLite (date())",
+      "description": "Built-in date() function output",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "SQLite Date/Time",
+        "url": "https://www.sqlite.org/lang_datefunc.html"
+      }
+    },
+    {
+      "id": "sql-server-23",
+      "standard": "SQL Server (Style 23)",
+      "description": "CONVERT(char(10), d, 23) — ISO 8601 extended",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "sql-server-112",
+      "standard": "SQL Server (Style 112)",
+      "description": "CONVERT(char(8), d, 112) — ISO basic",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "sql-server-111",
+      "standard": "SQL Server (Style 111)",
+      "description": "CONVERT(char(10), d, 111) — Japan slash style",
+      "format": "YYYY/MM/DD",
+      "example": "2026/11/26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "sql-server-102",
+      "standard": "SQL Server (Style 102)",
+      "description": "CONVERT(char(10), d, 102) — Microsoft 'ANSI' dot style",
+      "format": "YYYY.MM.DD",
+      "example": "2026.11.26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "sql-server-101",
+      "standard": "SQL Server (Style 101)",
+      "description": "CONVERT(char(10), d, 101) — US slash style",
+      "format": "MM/DD/YYYY",
+      "example": "11/26/2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "sql-server-103",
+      "standard": "SQL Server (Style 103)",
+      "description": "CONVERT(char(10), d, 103) — British/French slash style",
+      "format": "DD/MM/YYYY",
+      "example": "26/11/2026",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "database",
+      "reference": {
+        "label": "T-SQL CAST/CONVERT",
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/cast-and-convert-transact-sql"
+      }
+    },
+    {
+      "id": "oracle-to-char",
+      "standard": "Oracle Database (TO_CHAR)",
+      "description": "TO_CHAR(d, 'YYYY-MM-DD') explicit formatter",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "Oracle SQL Ref",
+        "url": "https://docs.oracle.com/en/database/oracle/oracle-database/23/sqlrf/TO_CHAR-datetime.html"
+      }
+    },
+    {
+      "id": "oracle-legacy-nls",
+      "standard": "Oracle Legacy (DD-MON-RR)",
+      "description": "Classic Oracle default NLS_DATE_FORMAT with 2-digit year",
+      "format": "DD-MON-RR",
+      "example": "26-NOV-26",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "database",
+      "reference": {
+        "label": "Oracle NLS_DATE_FORMAT",
+        "url": "https://docs.oracle.com/en/database/oracle/oracle-database/23/refrn/NLS_DATE_FORMAT.html"
+      }
+    },
+    {
+      "id": "db2-char-iso",
+      "standard": "IBM Db2 (CHAR ISO)",
+      "description": "CHAR(d, ISO) date formatting function",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "IBM Db2 Docs",
+        "url": "https://www.ibm.com/docs/en/db2/11.5?topic=functions-char"
+      }
+    },
+    {
+      "id": "bigquery-format-date",
+      "standard": "Google BigQuery (DATE)",
+      "description": "Default DATE output and FORMAT_DATE('%F', d)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "BigQuery Date Docs",
+        "url": "https://cloud.google.com/bigquery/docs/reference/standard-sql/date_functions#format_date"
+      }
+    },
+    {
+      "id": "snowflake-to-char",
+      "standard": "Snowflake (DATE)",
+      "description": "Default ISO DATE output and TO_CHAR(d, 'YYYY-MM-DD')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "Snowflake Docs",
+        "url": "https://docs.snowflake.com/en/sql-reference/functions/to_char"
+      }
+    },
+    {
+      "id": "duckdb-strftime",
+      "standard": "DuckDB (DATE)",
+      "description": "Default ISO DATE output and strftime(d, '%Y-%m-%d')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "database",
+      "reference": {
+        "label": "DuckDB Date Format",
+        "url": "https://duckdb.org/docs/sql/functions/dateformat.html"
+      }
+    },
+    {
+      "id": "unicode-ldml",
+      "standard": "Unicode LDML / ICU",
+      "description": "CLDR calendar date pattern using yyyy-MM-dd",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "Unicode TR35",
+        "url": "https://unicode.org/reports/tr35/tr35-dates.html#Date_Field_Symbol_Table"
+      }
+    },
+    {
+      "id": "posix-strftime-extended",
+      "standard": "POSIX strftime (%Y-%m-%d)",
+      "description": "Standard C / Unix date format specifiers",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "POSIX strftime",
+        "url": "https://pubs.opengroup.org/onlinepubs/9699919799/functions/strftime.html"
+      }
+    },
+    {
+      "id": "iso-c99-posix-f",
+      "standard": "ISO C99 / POSIX (%F)",
+      "description": "Shorthand specifier equivalent to %Y-%m-%d",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "POSIX strftime",
+        "url": "https://pubs.opengroup.org/onlinepubs/9699919799/functions/strftime.html"
+      }
+    },
+    {
+      "id": "posix-strftime-basic",
+      "standard": "POSIX strftime (%Y%m%d)",
+      "description": "Compact basic date format specifiers",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "POSIX strftime",
+        "url": "https://pubs.opengroup.org/onlinepubs/9699919799/functions/strftime.html"
+      }
+    },
+    {
+      "id": "gnu-date-iso",
+      "standard": "GNU coreutils (date -I)",
+      "description": "date --iso-8601 default output",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "GNU Coreutils",
+        "url": "https://www.gnu.org/software/coreutils/manual/html_node/Options-for-date.html"
+      }
+    },
+    {
+      "id": "bash-printf-date",
+      "standard": "Bash (printf '%(%F)T')",
+      "description": "Built-in Bash strftime formatting",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "GNU Bash Manual",
+        "url": "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-printf"
+      }
+    },
+    {
+      "id": "ls-long-iso",
+      "standard": "GNU ls (--time-style=long-iso)",
+      "description": "Long ISO timestamp date prefix",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "GNU ls Manual",
+        "url": "https://www.gnu.org/software/coreutils/manual/html_node/Formatting-file-timestamps.html"
+      }
+    },
+    {
+      "id": "git-log-short",
+      "standard": "Git (git log --date=short)",
+      "description": "Short commit date display format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "Git Log Docs",
+        "url": "https://git-scm.com/docs/git-log#Documentation/git-log.txt---dateltformatgt"
+      }
+    },
+    {
+      "id": "powershell-get-date",
+      "standard": "PowerShell (Get-Date)",
+      "description": "Get-Date -Format 'yyyy-MM-dd'",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "command-line",
+      "reference": {
+        "label": "PowerShell Get-Date",
+        "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-date"
+      }
+    },
+    {
+      "id": "php-datetime",
+      "standard": "PHP (DateTimeInterface)",
+      "description": "DateTimeInterface::format('Y-m-d')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "PHP Manual",
+        "url": "https://www.php.net/manual/en/datetime.format.php"
+      }
+    },
+    {
+      "id": "go-time-dateonly",
+      "standard": "Go (time.DateOnly)",
+      "description": "Go 1.20+ standard layout constant (2006-01-02)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "pkg.go.dev/time",
+        "url": "https://pkg.go.dev/time#pkg-constants"
+      }
+    },
+    {
+      "id": "java-iso-local-date",
+      "standard": "Java (ISO_LOCAL_DATE)",
+      "description": "DateTimeFormatter.ISO_LOCAL_DATE / LocalDate.toString()",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Java DateTimeFormatter",
+        "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/format/DateTimeFormatter.html#ISO_LOCAL_DATE"
+      }
+    },
+    {
+      "id": "java-basic-iso-date",
+      "standard": "Java (BASIC_ISO_DATE)",
+      "description": "DateTimeFormatter.BASIC_ISO_DATE (on LocalDate)",
+      "format": "YYYYMMDD",
+      "example": "20261126",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Java DateTimeFormatter",
+        "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/format/DateTimeFormatter.html#BASIC_ISO_DATE"
+      }
+    },
+    {
+      "id": "kotlin-localdate",
+      "standard": "Kotlin (kotlinx-datetime)",
+      "description": "kotlinx.datetime.LocalDate.toString()",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Kotlin Multiplatform",
+        "url": "https://kotlinlang.org/api/kotlinx-datetime/kotlinx-datetime/kotlinx.datetime/-local-date/"
+      }
+    },
+    {
+      "id": "dotnet-dateonly",
+      "standard": ".NET (DateOnly)",
+      "description": "DateOnly.ToString(\"O\") / \"yyyy-MM-dd\"",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": ".NET DateOnly",
+        "url": "https://learn.microsoft.com/en-us/dotnet/api/system.dateonly.tostring"
+      }
+    },
+    {
+      "id": "python-isoformat",
+      "standard": "Python (datetime)",
+      "description": "datetime.date.isoformat()",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Python Docs",
+        "url": "https://docs.python.org/3/library/datetime.html#datetime.date.isoformat"
+      }
+    },
+    {
+      "id": "ruby-iso8601",
+      "standard": "Ruby (Date)",
+      "description": "Date#iso8601 / Date#strftime('%F')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Ruby Date Docs",
+        "url": "https://docs.ruby-lang.org/en/master/Date.html#method-i-iso8601"
+      }
+    },
+    {
+      "id": "raku-yyyy-mm-dd",
+      "standard": "Raku (Date.yyyy-mm-dd)",
+      "description": "Built-in Date method literally named .yyyy-mm-dd",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Raku Docs",
+        "url": "https://docs.raku.org/type/Date#method_yyyy-mm-dd"
+      }
+    },
+    {
+      "id": "rust-chrono-naivedate",
+      "standard": "Rust (chrono)",
+      "description": "chrono::NaiveDate default Display format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "docs.rs/chrono",
+        "url": "https://docs.rs/chrono/latest/chrono/naive/struct.NaiveDate.html"
+      }
+    },
+    {
+      "id": "rust-time-date",
+      "standard": "Rust (time crate)",
+      "description": "time::Date::format with [year]-[month]-[day]",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "docs.rs/time",
+        "url": "https://docs.rs/time/latest/time/struct.Date.html"
+      }
+    },
+    {
+      "id": "cpp20-std-format",
+      "standard": "C++20 (std::format)",
+      "description": "std::format(\"{:%F}\", d) on chrono calendar type",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "cppreference",
+        "url": "https://en.cppreference.com/w/cpp/chrono/year_month_day/formatter"
+      }
+    },
+    {
+      "id": "swift-iso8601",
+      "standard": "Swift (Foundation)",
+      "description": "ISO8601DateFormatter (.withFullDate) / FormatStyle",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Apple Developer",
+        "url": "https://developer.apple.com/documentation/foundation/iso8601dateformatter"
+      }
+    },
+    {
+      "id": "dart-intl",
+      "standard": "Dart (intl)",
+      "description": "DateFormat('yyyy-MM-dd')",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "pub.dev/intl",
+        "url": "https://pub.dev/documentation/intl/latest/intl/DateFormat-class.html"
+      }
+    },
+    {
+      "id": "haskell-iso8601",
+      "standard": "Haskell (time)",
+      "description": "Data.Time.Format.ISO8601.iso8601Show (on Day)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Hackage time",
+        "url": "https://hackage.haskell.org/package/time/docs/Data-Time-Format-ISO8601.html"
+      }
+    },
+    {
+      "id": "elixir-iso8601",
+      "standard": "Elixir (Date)",
+      "description": "Date.to_iso8601/1",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "HexDocs Elixir",
+        "url": "https://hexdocs.pm/elixir/Date.html#to_iso8601/1"
+      }
+    },
+    {
+      "id": "r-sys-date",
+      "standard": "R (Sys.Date())",
+      "description": "Sys.Date() default print format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "R Documentation",
+        "url": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/Sys.time.html"
+      }
+    },
+    {
+      "id": "julia-dates-date",
+      "standard": "Julia (Dates.Date)",
+      "description": "Dates.Date default print format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Julia Docs",
+        "url": "https://docs.julialang.org/en/v1/stdlib/Dates/"
+      }
+    },
+    {
+      "id": "perl-time-piece",
+      "standard": "Perl (Time::Piece)",
+      "description": "localtime->ymd (with use Time::Piece)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Perldoc",
+        "url": "https://perldoc.perl.org/Time::Piece"
+      }
+    },
+    {
+      "id": "lua-os-date",
+      "standard": "Lua (os.date)",
+      "description": "os.date(\"%Y-%m-%d\")",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "Lua 5.4 Manual",
+        "url": "https://www.lua.org/manual/5.4/manual.html#pdf-os.date"
+      }
+    },
+    {
+      "id": "common-lisp-local-time",
+      "standard": "Common Lisp (local-time)",
+      "description": "local-time:+iso-8601-date-format+",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "local-time Manual",
+        "url": "https://common-lisp.net/project/local-time/manual.html"
+      }
+    },
+    {
+      "id": "js-temporal-plaindate",
+      "standard": "JavaScript (Temporal)",
+      "description": "Temporal.PlainDate.prototype.toString() (ISO calendar)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "MDN Temporal",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/toString"
+      }
+    },
+    {
+      "id": "js-toisostring",
+      "standard": "JavaScript (toISOString)",
+      "description": "new Date().toISOString().slice(0, 10) (UTC & 4-digit year caveat)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "MDN Date",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString"
+      }
+    },
+    {
+      "id": "js-en-ca-sv-se",
+      "standard": "JavaScript (en-CA / sv-SE)",
+      "description": "toLocaleDateString('en-CA') (CLDR locale-dependent quirk)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "programming-language",
+      "reference": {
+        "label": "MDN Intl",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString"
+      }
+    },
+    {
+      "id": "latex-datetime2",
+      "standard": "LaTeX (datetime2)",
+      "description": "\\DTMsetdatestyle{iso}",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "document-format",
+      "reference": {
+        "label": "CTAN datetime2",
+        "url": "https://ctan.org/pkg/datetime2"
+      }
+    },
+    {
+      "id": "excel-yyyy-mm-dd",
+      "standard": "Excel Custom Format",
+      "description": "yyyy-mm-dd cell display number format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "document-format",
+      "reference": {
+        "label": "Microsoft Support",
+        "url": "https://support.microsoft.com/en-us/office/format-a-date-the-way-you-want-8e10019e-d5d8-47a1-ba95-db95123d273e"
+      }
+    },
+    {
+      "id": "calver-yyyy-mm-dd",
+      "standard": "CalVer (YYYY.MM.DD Zero-Padded)",
+      "description": "Calendar Versioning convention (e.g., yt-dlp, certifi) using dot segments",
+      "format": "YYYY.MM.DD",
+      "example": "2026.11.26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "CalVer.org",
+        "url": "https://calver.org/"
+      }
+    },
+    {
+      "id": "sas-yymmddp10",
+      "standard": "SAS (YYMMDDP10.)",
+      "description": "SAS statistical software big-endian dot-delimited date format",
+      "format": "YYYY.MM.DD",
+      "example": "2026.11.26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "programming-language",
+      "reference": {
+        "label": "SAS Documentation",
+        "url": "https://documentation.sas.com/"
+      }
+    },
+    {
+      "id": "exif-gps-datestamp",
+      "standard": "EXIF (GPSDateStamp)",
+      "description": "JEITA Exif image metadata big-endian colon-delimited date format",
+      "format": "YYYY:MM:DD",
+      "example": "2026:11:26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "data-serialization",
+      "reference": {
+        "label": "CIPA Exif 2.32",
+        "url": "https://www.cipa.jp/std/documents/e/DC-008-Translation-2019-E.pdf"
+      }
+    },
+    {
+      "id": "db-partition-underscore",
+      "standard": "Database Partition / Filename",
+      "description": "Underscore-delimited big-endian identifier",
+      "format": "YYYY_MM_DD",
+      "example": "2026_11_26",
+      "iso8601Compliant": false,
+      "verdict": "Tolerated",
+      "category": "convention",
+      "reference": {
+        "label": "Wikipedia Date Format",
+        "url": "https://en.wikipedia.org/wiki/Date_format_by_country"
+      }
+    },
+    {
+      "id": "cobol-julian-yyddd",
+      "standard": "Mainframe / COBOL Julian (YYDDD)",
+      "description": "Legacy 2-digit year + 3-digit ordinal day (Y2K hazard)",
+      "format": "YYDDD",
+      "example": "26330",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "IBM Enterprise COBOL",
+        "url": "https://www.ibm.com/docs/en/cobol-zos"
+      }
+    },
+    {
+      "id": "unix-epoch-seconds",
+      "standard": "Unix Epoch Time (time_t)",
+      "description": "Seconds elapsed since 1970-01-01T00:00:00Z (opaque integer)",
+      "format": "Seconds since 1970",
+      "example": "1795651200",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "POSIX Base Defs",
+        "url": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap04.html#tag_04_16"
+      }
+    },
+    {
+      "id": "unix-epoch-days",
+      "standard": "Unix Epoch Days (Avro / Parquet)",
+      "description": "Integer days elapsed since 1970-01-01",
+      "format": "Days since 1970",
+      "example": "20783",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "Apache Parquet Types",
+        "url": "https://parquet.apache.org/docs/file-format/types/"
+      }
+    },
+    {
+      "id": "astronomical-julian-day",
+      "standard": "Astronomical Julian Day (JD)",
+      "description": "Continuous count of days since noon 4713-01-01 BC",
+      "format": "JD Decimal",
+      "example": "2461370.5",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "IAU SOFA",
+        "url": "https://www.iausofa.org/"
+      }
+    },
+    {
+      "id": "modified-julian-date",
+      "standard": "Modified Julian Date (MJD)",
+      "description": "Aerospace/astronomy day count since 1858-11-17T00:00:00Z",
+      "format": "MJD Integer",
+      "example": "61370",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "IAU Resolution",
+        "url": "https://www.iau.org/"
+      }
+    },
+    {
+      "id": "excel-1900-serial",
+      "standard": "Excel 1900 Serial Date",
+      "description": "Days since 1899-12-31 including the 1900 leap-year bug",
+      "format": "Serial Integer",
+      "example": "46352",
+      "iso8601Compliant": false,
+      "verdict": "Crime",
+      "category": "legacy-numeric",
+      "reference": {
+        "label": "Microsoft Docs",
+        "url": "https://learn.microsoft.com/en-us/office/troubleshoot/excel/1900-and-1904-date-system"
+      }
+    },
+    {
+      "id": "xkcd-1179",
+      "standard": "xkcd 1179 Compliant",
+      "description": "Randall Munroe's PSA for the one true date format",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "humor",
+      "reference": {
+        "label": "xkcd #1179",
+        "url": "https://xkcd.com/1179/"
+      }
+    },
+    {
+      "id": "proleptic-gregorian",
+      "standard": "Proleptic Gregorian",
+      "description": "Extended backward prior to 1582-10-15 (by mutual agreement in ISO 8601)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "ISO 8601-1:2019",
+        "url": "https://www.iso.org/standard/70907.html"
+      }
+    },
+    {
+      "id": "big-endian",
+      "standard": "Big-Endian",
+      "description": "Most significant unit first (Year → Month → Day)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "Wikipedia Endianness",
+        "url": "https://en.wikipedia.org/wiki/Endianness#Time_and_date"
+      }
+    },
+    {
+      "id": "lexicographically-sortable",
+      "standard": "Lexicographically Sortable",
+      "description": "Alphabetical (A–Z) sorting equals chronological sorting (years 0000–9999)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "Wikipedia ISO 8601",
+        "url": "https://en.wikipedia.org/wiki/ISO_8601#General_principles"
+      }
+    },
+    {
+      "id": "unambiguous",
+      "standard": "Unambiguous",
+      "description": "Zero confusion between month and day (Anti-MM/DD/YYYY)",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "W3C Date Formats",
+        "url": "https://www.w3.org/QA/Tips/iso-date"
+      }
+    },
+    {
+      "id": "y10k-boundary",
+      "standard": "Y10K Boundary (Four-Digit Year)",
+      "description": "Fixed-width 4-digit year; requires +10000-01-01 expanded syntax starting year 10000",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "convention",
+      "reference": {
+        "label": "Wikipedia Y10K",
+        "url": "https://en.wikipedia.org/wiki/Year_10,000_problem"
+      }
+    },
+    {
+      "id": "the-correct-format",
+      "standard": "The Correct Format",
+      "description": "Self-explanatory",
+      "format": "YYYY-MM-DD",
+      "example": "2026-11-26",
+      "iso8601Compliant": true,
+      "verdict": "Approved",
+      "category": "humor",
+      "reference": {
+        "label": "xkcd #1179",
+        "url": "https://xkcd.com/1179/"
+      }
+    }
+  ]
+}

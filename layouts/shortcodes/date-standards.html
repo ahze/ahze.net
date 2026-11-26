@@ -1,0 +1,269 @@
+{{- $src := .Get "src" | default ("data/date-standards.json" | relURL) -}}
+<div class="ds-explorer" data-src="{{ $src }}">
+  <div class="ds-toolbar">
+    <div class="ds-pills" role="group" aria-label="Filter by verdict">
+      <button type="button" class="ds-pill is-active" data-verdict="All">All <span class="ds-count" data-count="All">156</span></button>
+      <button type="button" class="ds-pill ds-pill-approved" data-verdict="Approved">Approved <span class="ds-count" data-count="Approved">124</span></button>
+      <button type="button" class="ds-pill ds-pill-tolerated" data-verdict="Tolerated">Tolerated <span class="ds-count" data-count="Tolerated">11</span></button>
+      <button type="button" class="ds-pill ds-pill-crime" data-verdict="Crime">Crime <span class="ds-count" data-count="Crime">21</span></button>
+    </div>
+    <div class="ds-inputs">
+      <select class="ds-select" aria-label="Filter by category">
+        <option value="All">All categories</option>
+      </select>
+      <input type="search" class="ds-search" placeholder="Search standards, formats, examples..." aria-label="Search date standards" autocomplete="off">
+    </div>
+  </div>
+
+  <div class="ds-meta">
+    <span class="ds-status">Loading dataset...</span>
+    <button type="button" class="ds-reset" hidden>Reset filters</button>
+  </div>
+
+  <div class="ds-table-wrap">
+    <table class="ds-table">
+      <thead>
+        <tr>
+          <th data-sort="standard" class="ds-sortable">Standard</th>
+          <th data-sort="format" class="ds-sortable">Format / Example</th>
+          <th data-sort="iso8601Compliant" class="ds-sortable ds-col-iso">ISO 8601</th>
+          <th data-sort="verdict" class="ds-sortable ds-col-verdict">Verdict</th>
+          <th class="ds-col-ref">Reference</th>
+        </tr>
+      </thead>
+      <tbody class="ds-tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+(function () {
+  const root = document.currentScript.previousElementSibling;
+  if (!root || !root.classList.contains("ds-explorer")) return;
+
+  const src = root.dataset.src;
+  const pills = Array.from(root.querySelectorAll(".ds-pill"));
+  const categorySelect = root.querySelector(".ds-select");
+  const searchInput = root.querySelector(".ds-search");
+  const statusEl = root.querySelector(".ds-status");
+  const resetBtn = root.querySelector(".ds-reset");
+  const tbody = root.querySelector(".ds-tbody");
+  const headers = Array.from(root.querySelectorAll("th.ds-sortable"));
+
+  const state = {
+    items: [],
+    verdict: "All",
+    category: "All",
+    query: "",
+    sortKey: null,
+    sortDir: 1
+  };
+
+  function formatCategory(slug) {
+    return slug
+      .split("-")
+      .map((w) => (w === "rfc" ? "RFC" : w.charAt(0).toUpperCase() + w.slice(1)))
+      .join(" ");
+  }
+
+  function safeUrl(url) {
+    if (typeof url !== "string") return null;
+    return /^https?:\/\//i.test(url) ? url : null;
+  }
+
+  function populateCounts(items) {
+    const counts = { All: items.length, Approved: 0, Tolerated: 0, Crime: 0 };
+    const catCounts = new Map();
+    for (const item of items) {
+      if (counts[item.verdict] !== undefined) counts[item.verdict] += 1;
+      catCounts.set(item.category, (catCounts.get(item.category) || 0) + 1);
+    }
+    for (const [key, val] of Object.entries(counts)) {
+      const span = root.querySelector(`.ds-count[data-count="${key}"]`);
+      if (span) span.textContent = String(val);
+    }
+    const sortedCats = Array.from(catCounts.entries()).sort((a, b) => b[1] - a[1]);
+    for (const [slug, count] of sortedCats) {
+      const opt = document.createElement("option");
+      opt.value = slug;
+      opt.textContent = `${formatCategory(slug)} (${count})`;
+      categorySelect.appendChild(opt);
+    }
+  }
+
+  function getFiltered() {
+    const q = state.query.trim().toLowerCase();
+    let list = state.items.filter((item) => {
+      if (state.verdict !== "All" && item.verdict !== state.verdict) return false;
+      if (state.category !== "All" && item.category !== state.category) return false;
+      if (!q) return true;
+      const hay = [
+        item.standard,
+        item.description,
+        item.format,
+        item.example,
+        item.category,
+        item.verdict,
+        item.reference && item.reference.label
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (state.sortKey) {
+      const key = state.sortKey;
+      const dir = state.sortDir;
+      list = list.slice().sort((a, b) => {
+        const av = a[key];
+        const bv = b[key];
+        if (typeof av === "boolean" && typeof bv === "boolean") {
+          return (av === bv ? 0 : av ? -1 : 1) * dir;
+        }
+        return String(av || "").localeCompare(String(bv || "")) * dir;
+      });
+    }
+    return list;
+  }
+
+  function render() {
+    const rows = getFiltered();
+    const isFiltered = state.verdict !== "All" || state.category !== "All" || state.query.trim() !== "";
+    resetBtn.hidden = !isFiltered;
+    statusEl.textContent = `Showing ${rows.length} of ${state.items.length} standards`;
+
+    tbody.textContent = "";
+    if (rows.length === 0) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.colSpan = 5;
+      td.className = "ds-empty";
+      td.textContent = "No matching date standards found.";
+      tr.appendChild(td);
+      tbody.appendChild(tr);
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    for (const item of rows) {
+      const tr = document.createElement("tr");
+
+      const tdStd = document.createElement("td");
+      tdStd.className = "ds-cell-standard";
+      const nameEl = document.createElement("div");
+      nameEl.className = "ds-std-name";
+      nameEl.textContent = item.standard;
+      const descEl = document.createElement("div");
+      descEl.className = "ds-std-desc";
+      descEl.textContent = item.description;
+      const catEl = document.createElement("span");
+      catEl.className = "ds-cat-tag";
+      catEl.textContent = formatCategory(item.category);
+      tdStd.append(nameEl, descEl, catEl);
+
+      const tdFmt = document.createElement("td");
+      tdFmt.className = "ds-cell-format";
+      const fmtCode = document.createElement("code");
+      fmtCode.className = "ds-code";
+      fmtCode.textContent = item.format;
+      const exEl = document.createElement("div");
+      exEl.className = "ds-example";
+      exEl.textContent = item.example;
+      tdFmt.append(fmtCode, exEl);
+
+      const tdIso = document.createElement("td");
+      tdIso.className = "ds-col-iso";
+      tdIso.dataset.label = "ISO 8601";
+      const isoBadge = document.createElement("span");
+      isoBadge.className = item.iso8601Compliant ? "ds-iso ds-iso-yes" : "ds-iso ds-iso-no";
+      isoBadge.textContent = item.iso8601Compliant ? "Yes" : "No";
+      tdIso.appendChild(isoBadge);
+
+      const tdVerdict = document.createElement("td");
+      tdVerdict.className = "ds-col-verdict";
+      tdVerdict.dataset.label = "Verdict";
+      const vBadge = document.createElement("span");
+      vBadge.className = `ds-verdict ds-verdict-${item.verdict.toLowerCase()}`;
+      vBadge.textContent = item.verdict;
+      tdVerdict.appendChild(vBadge);
+
+      const tdRef = document.createElement("td");
+      tdRef.className = "ds-col-ref";
+      tdRef.dataset.label = "Reference";
+      const href = safeUrl(item.reference && item.reference.url);
+      if (href) {
+        const a = document.createElement("a");
+        a.href = href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = item.reference.label || "Spec";
+        tdRef.appendChild(a);
+      } else {
+        tdRef.textContent = (item.reference && item.reference.label) || "-";
+      }
+
+      tr.append(tdStd, tdFmt, tdIso, tdVerdict, tdRef);
+      frag.appendChild(tr);
+    }
+    tbody.appendChild(frag);
+  }
+
+  pills.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.verdict = btn.dataset.verdict;
+      pills.forEach((p) => p.classList.toggle("is-active", p === btn));
+      render();
+    });
+  });
+
+  categorySelect.addEventListener("change", () => {
+    state.category = categorySelect.value;
+    render();
+  });
+
+  searchInput.addEventListener("input", () => {
+    state.query = searchInput.value;
+    render();
+  });
+
+  resetBtn.addEventListener("click", () => {
+    state.verdict = "All";
+    state.category = "All";
+    state.query = "";
+    categorySelect.value = "All";
+    searchInput.value = "";
+    pills.forEach((p) => p.classList.toggle("is-active", p.dataset.verdict === "All"));
+    render();
+  });
+
+  headers.forEach((th) => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.sort;
+      if (state.sortKey === key) {
+        state.sortDir *= -1;
+      } else {
+        state.sortKey = key;
+        state.sortDir = 1;
+      }
+      headers.forEach((h) => h.removeAttribute("data-dir"));
+      th.setAttribute("data-dir", state.sortDir === 1 ? "asc" : "desc");
+      render();
+    });
+  });
+
+  fetch(src)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((data) => {
+      state.items = Array.isArray(data.formats) ? data.formats : [];
+      populateCounts(state.items);
+      render();
+    })
+    .catch((err) => {
+      statusEl.textContent = `Failed to load date standards dataset (${err.message}).`;
+    });
+})();
+</script>
