@@ -53,11 +53,11 @@ params:
 
   homeInfoParams:
     Title: "Hi there 👋"
-    Content: >
+    Content: |
       <img src="/images/profile.jpg" width="120" height="120" style="border-radius: 50%; margin-bottom: 20px;">
-      
+
       Welcome to my personal site. I am a **Technical Program Manager** and FreeBSD enthusiast.
-      
+
       I created the **Daemonless** project to bring the ease of Docker to FreeBSD Jails.
       Here I write about infrastructure, automation, and my homelab journey.
 
