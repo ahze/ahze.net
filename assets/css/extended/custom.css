@@ -334,3 +334,118 @@ pre.mermaid svg {
         max-width: none;
     }
 }
+
+/* pkg-slim proportional breakdown chart */
+.ps-chart {
+    margin: 1.5rem 0;
+    padding: 1.15rem 1.25rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.ps-bar-group {
+    margin-bottom: 1rem;
+}
+
+.ps-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 0.88rem;
+    margin-bottom: 0.4rem;
+    color: var(--primary);
+}
+
+.ps-bar-header span:last-child {
+    color: var(--secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+.ps-bar-track {
+    display: flex;
+    height: 28px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+}
+
+.ps-bar-track-after {
+    background: transparent;
+    border-style: dashed;
+}
+
+.ps-seg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    letter-spacing: 0.01em;
+}
+
+.ps-seg-kept { background: #16a34a; }
+.ps-seg-dev { background: #d97706; }
+.ps-seg-tc { background: #dc2626; }
+.ps-seg-docs { background: #9333ea; }
+
+.ps-seg-saved {
+    flex: 1;
+    color: var(--secondary);
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+.ps-legend {
+    display: grid;
+    gap: 0.55rem;
+    margin-top: 1.1rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border);
+}
+
+.ps-row {
+    display: grid;
+    grid-template-columns: 12px 115px 95px 1fr;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+
+.ps-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    transform: translateY(1px);
+}
+
+.ps-tier {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.ps-size {
+    font-variant-numeric: tabular-nums;
+    color: var(--secondary);
+    text-align: right;
+}
+
+.ps-desc {
+    color: var(--secondary);
+}
+
+@media (max-width: 640px) {
+    .ps-row {
+        grid-template-columns: 12px 1fr auto;
+    }
+
+    .ps-desc {
+        grid-column: 2 / -1;
+        font-size: 0.82rem;
+    }
+}

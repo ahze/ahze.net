@@ -17,27 +17,56 @@ The `postgres` binary itself is 9.4 MB. Yet installing `postgresql18-server` on 
 
 FreeBSD binary packages are built with general-purpose default options. Because Postgres enables LLVM JIT, `pkg` pulls in the entire `llvm19` package, even though Postgres only links one shared library (`libLLVM.so.19.1`) at runtime:
 
-```mermaid
-flowchart TD
-    pg["postgresql18-server (25 MB)"] --> llvm["llvm19 (1.7 GB total)"]
-    llvm --> keep["libLLVM.so.19.1 (118 MB)<br/>Kept for runtime JIT"]
-    llvm --> bin["clang / lld / opt binaries (412 MB)<br/>Stripped"]
-    llvm --> libs["static .a + libclang / MLIR / LLDB (1.05 GB)<br/>Stripped"]
-    llvm --> hdr["headers & docs (186 MB)<br/>Stripped"]
-    llvm --> py["python312 (178 MB)"]
-    py --> pytest["stdlib test/ & idlelib (130 MB)<br/>Stripped"]
-    llvm --> perl["perl5 (57 MB)"]
-
-    style pg fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
-    style llvm fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:1.5px
-    style py fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:1.5px
-    style perl fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:1.5px
-    style keep fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px
-    style bin fill:#fee2e2,stroke:#dc2626,color:#7f1d1d,stroke-width:1.5px,stroke-dasharray: 4 3
-    style libs fill:#fee2e2,stroke:#dc2626,color:#7f1d1d,stroke-width:1.5px,stroke-dasharray: 4 3
-    style hdr fill:#fee2e2,stroke:#dc2626,color:#7f1d1d,stroke-width:1.5px,stroke-dasharray: 4 3
-    style pytest fill:#fee2e2,stroke:#dc2626,color:#7f1d1d,stroke-width:1.5px,stroke-dasharray: 4 3
-```
+<div class="ps-chart" role="figure" aria-label="PostgreSQL 18 uncompressed image breakdown before and after pkg-slim">
+  <div class="ps-bar-group">
+    <div class="ps-bar-header">
+      <strong>Before pkg-slim</strong>
+      <span>2.63 GB uncompressed (703 MB download)</span>
+    </div>
+    <div class="ps-bar-track">
+      <div class="ps-seg ps-seg-kept" style="width: 23.3%" title="Kept at runtime: 586 MB">23%</div>
+      <div class="ps-seg ps-seg-dev" style="width: 43.3%" title="dev tier stripped: 1.09 GB">dev 43%</div>
+      <div class="ps-seg ps-seg-tc" style="width: 30.2%" title="toolchain tier stripped: 762 MB">toolchain 30%</div>
+      <div class="ps-seg ps-seg-docs" style="width: 3.2%" title="docs tier stripped: 82 MB"></div>
+    </div>
+  </div>
+  <div class="ps-bar-group">
+    <div class="ps-bar-header">
+      <strong>After pkg-slim</strong>
+      <span>586 MB uncompressed (185 MB download)</span>
+    </div>
+    <div class="ps-bar-track ps-bar-track-after">
+      <div class="ps-seg ps-seg-kept" style="width: 23.3%">586 MB</div>
+      <div class="ps-seg ps-seg-saved">-77.7% removed at pkg extraction time</div>
+    </div>
+  </div>
+  <div class="ps-legend">
+    <div class="ps-row">
+      <span class="ps-dot ps-seg-kept"></span>
+      <span class="ps-tier">Kept</span>
+      <span class="ps-size">586 MB</span>
+      <span class="ps-desc">FreeBSD base, Postgres, ICU, and <code>libLLVM.so.19.1</code> (118 MB) for runtime JIT</span>
+    </div>
+    <div class="ps-row">
+      <span class="ps-dot ps-seg-dev"></span>
+      <span class="ps-tier">dev tier</span>
+      <span class="ps-size">1,090 MB</span>
+      <span class="ps-desc">946 MB static <code>.a</code> archives, 130 MB Python <code>test/</code> and <code>idlelib</code>, 14 MB headers and <code>pkgconfig</code></span>
+    </div>
+    <div class="ps-row">
+      <span class="ps-dot ps-seg-tc"></span>
+      <span class="ps-tier">toolchain tier</span>
+      <span class="ps-size">762 MB</span>
+      <span class="ps-desc">412 MB <code>clang</code>/<code>lld</code>/<code>opt</code> binaries, 350 MB <code>libclang</code>/MLIR/LLDB and LLVM headers</span>
+    </div>
+    <div class="ps-row">
+      <span class="ps-dot ps-seg-docs"></span>
+      <span class="ps-tier">docs tier</span>
+      <span class="ps-size">82 MB</span>
+      <span class="ps-desc"><code>share/doc</code>, man pages, info pages, and examples</span>
+    </div>
+  </div>
+</div>
 
 The same fan-out hits media and web apps: `ffmpeg` and `libvips` pull in `mesa-libs` and `llvm19`, plus `openblas`, `gcc14`, and GNU `binutils`. That single dependency chain is why ONLYOFFICE started as a 2.8 GB download and Emby was 2.2 GB.
 
