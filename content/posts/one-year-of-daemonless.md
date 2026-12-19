@@ -261,7 +261,7 @@ Even with all of that noise baked in, the split is still interesting. GHCR carri
 
 One of the nicest surprises of the last year has been watching the broader FreeBSD ecosystem rally around native OCI containers:
 
-- **[AppJail](https://appjail.readthedocs.io/)** became a tier-one supported runtime in Daemonless back in March 2026, with generated AppJail Director bundles, CI testing alongside Podman, and first-class support in Fjord.
+- **[AppJail](https://appjail.readthedocs.io/)**: we became partners back in March 2026 to make AppJail a tier-one supported runtime, with generated AppJail Director bundles, CI testing alongside Podman, and first-class support in Fjord.
 - **[FreeCORE](https://freecore.org)** shipped `15.1-RELEASE` in October 2026 (after September RCs) with native Podman and Daemonless container apps wired straight into its NAS web UI.
 - **[Sylve](https://sylve.io)** landed Podman container support in its nightly builds in early November 2026, putting OCI containers alongside Bhyve VMs, Jails, and ZFS in one control plane.
 - **[Fjord](https://github.com/daemonless/fjord)** covers standalone FreeBSD hosts with a browser catalog and compose stack manager for both Podman and AppJail.
